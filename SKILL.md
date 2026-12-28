@@ -6,7 +6,7 @@ description: 根据 PRD 生成实现级技术设计文稿(中文 Markdown)、固
 version: 1.0.1
 description_zh: 把 PRD 变成研发能直接开工、测试能直接拆用例的技术设计文稿——补齐接口字段、表结构、错误码、并发与边界,并把 PRD 里没写清的地方收敛成一份带默认假设的待确认清单。适合技术负责人、开发与测试。
 description_en: Turns a PRD into an implementation-level technical design doc that engineers can code from and QA can test against — interfaces, schemas, error codes, concurrency, edge cases, decision records, plus an explicit open-questions list. Built for tech leads, developers and QA.
-author: 青山行
+author: 架构师长安
 examples_zh:
   - 帮我按这份 PRD 出一份技术设计文档,接口和数据表要写到能直接开发
   - 只要方案级就行,不用写字段细节,给我架构图和模块划分
